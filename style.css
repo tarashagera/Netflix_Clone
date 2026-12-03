@@ -1,0 +1,382 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Main background */
+
+.hero {
+    min-height: 90vh;
+    background-color: #151515;
+
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.75)
+    ), url("./background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 4px solid #e50914;
+}
+
+/* Navigation bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.language {
+    background-color: #161616;
+    color: white;
+    padding: 8px 15px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b20710;
+}
+
+.signin {
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Main heading */
+
+.hero-content {
+    text-align: center;
+    max-width: 750px;
+    margin: 120px auto 0;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-content h3 {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Email input and button */
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.email-box input {
+    width: 350px;
+    padding: 18px;
+    font-size: 16px;
+    background-color: rgba(20, 20, 20, 0.8);
+    border: 1px solid gray;
+    border-radius: 4px;
+    color: white;
+}
+
+.email-box button {
+    padding: 15px 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Common section styling */
+
+section {
+    width: 80%;
+    margin: 45px auto;
+}
+
+section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Trending movies */
+
+.movies {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 15px;
+}
+
+.movie {
+    position: relative;
+    min-width: 180px;
+    transition: transform 0.3s;
+}
+
+.movie img {
+    display: block;
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.movie:hover {
+    transform: scale(1.05);
+}
+
+.movie span {
+    position: absolute;
+    bottom: 5px;
+    left: -12px;
+    font-size: 85px;
+    font-weight: bold;
+    color: black;
+    -webkit-text-stroke: 2px white;
+}
+
+/* More reasons to join */
+
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    flex: 1;
+    min-height: 280px;
+    padding: 22px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #192145, #210f20);
+    position: relative;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #bcbcbc;
+    line-height: 1.5;
+    font-size: 16px;
+    margin-bottom: 55px;
+}
+
+.card-icon {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 40px;
+}
+
+/* Frequently asked questions */
+
+details {
+    background-color: #2d2d2d;
+    margin-bottom: 8px;
+}
+
+summary {
+    padding: 25px;
+    font-size: 23px;
+    cursor: pointer;
+    list-style: none;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary:hover {
+    background-color: #414141;
+}
+
+summary::after {
+    content: "+";
+    float: right;
+    font-size: 30px;
+}
+
+details[open] summary::after {
+    content: "-";
+}
+
+details p {
+    padding: 25px;
+    font-size: 20px;
+    line-height: 1.5;
+    border-top: 1px solid black;
+}
+
+/* Bottom email section */
+
+.bottom-email {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.bottom-email p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Footer */
+
+footer {
+    width: 80%;
+    margin: 40px auto;
+    color: #b3b3b3;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    display: block;
+    color: #b3b3b3;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.country {
+    margin-top: 30px;
+}
+
+.credit {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Responsive design for tablets */
+
+@media screen and (max-width: 1000px) {
+
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 40%;
+    }
+}
+
+/* Responsive design for mobile phones */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-buttons {
+        gap: 8px;
+    }
+
+    .language {
+        font-size: 14px;
+        padding: 7px;
+    }
+
+    .hero-content {
+        margin-top: 70px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .email-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-box input {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .email-box button {
+        font-size: 18px;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        min-height: 200px;
+    }
+
+    summary {
+        font-size: 18px;
+        padding: 20px;
+    }
+
+    details p {
+        font-size: 16px;
+    }
+
+    .footer-links > div {
+        width: 45%;
+    }
+
+    footer {
+        width: 90%;
+    }
+}
